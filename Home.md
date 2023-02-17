@@ -1,1 +1,1 @@
-Welcome to the SimSpaceChallenge wiki!
+Welcome to the SimSpaceChallenge DOGS! Test Plan.
